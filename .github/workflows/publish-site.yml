@@ -1,0 +1,35 @@
+name: publish site
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "site/**"
+      - ".github/workflows/publish-site.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish site to gh-pages
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp_dir="$(mktemp -d)"
+          cp -R site/. "$tmp_dir/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin gh-pages || true
+          git checkout --orphan gh-pages-new
+          git rm -rf .
+          cp -R "$tmp_dir"/. .
+          touch .nojekyll
+          git add .
+          git commit -m "Deploy site"
+          git push --force origin gh-pages-new:gh-pages
