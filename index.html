@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VS Code OAI2LMApi Model Discovery</title>
+    <meta
+      name="description"
+      content="A pixel-style VS Code companion extension for OAI2LMApi. Configure OpenAI-compatible endpoints, refresh models, and list available model IDs cleanly."
+    />
+    <meta
+      name="keywords"
+      content="VS Code,OAI2LMApi,OpenAI compatible API,model discovery,models query,模型查找,模型查询,中转站模型,VS Code 插件"
+    />
+    <meta name="robots" content="index, follow" />
+    <link
+      rel="canonical"
+      href="https://cppywh.github.io/vscode-oai2lmapi-model-discovery/"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="alternate" hreflang="en" href="https://cppywh.github.io/vscode-oai2lmapi-model-discovery/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://cppywh.github.io/vscode-oai2lmapi-model-discovery/#zh" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="VS Code OAI2LMApi Model Discovery" />
+    <meta
+      property="og:description"
+      content="Quick OpenAI-compatible model discovery for OAI2LMApi in VS Code."
+    />
+    <meta
+      property="og:url"
+      content="https://cppywh.github.io/vscode-oai2lmapi-model-discovery/"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="VS Code OAI2LMApi Model Discovery" />
+    <meta
+      name="twitter:description"
+      content="Configure endpoints, refresh OAI2LMApi, and list model IDs cleanly."
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "VS Code OAI2LMApi Model Discovery",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows, macOS, Linux",
+        "softwareVersion": "0.1.0",
+        "description": "A VS Code companion extension for OAI2LMApi that configures OpenAI-compatible endpoints and lists available model IDs.",
+        "codeRepository": "https://github.com/cppywh/vscode-oai2lmapi-model-discovery",
+        "license": "https://github.com/cppywh/vscode-oai2lmapi-model-discovery/blob/main/LICENSE",
+        "programmingLanguage": "JavaScript",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="scanlines" aria-hidden="true"></div>
+    <header class="hero">
+      <nav class="topbar" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="OAI2LMApi Model Discovery home">
+          <span class="brand-mark">MD</span>
+          <span>Model Discovery</span>
+        </a>
+        <div class="navlinks">
+          <a href="#ai-deploy">AI Deploy</a>
+          <a href="#features">Features</a>
+          <a href="#install">Install</a>
+          <a href="#seo">SEO</a>
+          <a href="https://github.com/cppywh/vscode-oai2lmapi-model-discovery">GitHub</a>
+        </div>
+      </nav>
+
+      <section id="top" class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">VS Code extension · OAI2LMApi helper · OpenAI-compatible APIs</p>
+          <h1>Find relay-station models without reading noisy logs.</h1>
+          <p class="lead">
+            Configure an OpenAI-compatible endpoint, refresh OAI2LMApi, and print
+            available model IDs as a clean one-model-per-line list.
+          </p>
+          <p class="lead zh">
+            一个用于 OAI2LMApi 的 VS Code 伴生扩展：配置中转站地址、刷新模型，并清爽查看可用模型 ID。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#install">Install locally</a>
+            <a class="button" href="#ai-deploy">Ask AI to deploy</a>
+          </div>
+        </div>
+
+        <div class="terminal" aria-label="Compact model list preview">
+          <div class="terminal-title">
+            <span></span>
+            <span></span>
+            <span></span>
+            <strong>Output &gt; OAI2LMApi Model Discovery</strong>
+          </div>
+          <pre><code>14 models from https://example.com/v1
+
+deepseek-v4-flash
+deepseek-v4-pro
+glm-5.2
+grok-4
+o3
+qwen3-coder</code></pre>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="ai-deploy" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Copy-paste first</p>
+          <h2>Let your AI deploy it for you</h2>
+          <p>
+            Most users now ask an AI coding assistant to install small tools.
+            Give it this prompt and let it run the commands in VS Code.
+          </p>
+        </div>
+        <div class="prompt-card">
+          <button class="copy-button" data-copy-target="ai-prompt">Copy</button>
+          <pre id="ai-prompt"><code>You are helping me install a VS Code companion extension.
+
+Goal:
+Install VS Code OAI2LMApi Model Discovery from:
+https://github.com/cppywh/vscode-oai2lmapi-model-discovery
+
+Steps:
+1. Check that VS Code is installed and the `code` command works.
+2. Install OAI2LMApi:
+   code --install-extension oai2lmapi.oai2lmapi
+3. Clone the repository.
+4. Run:
+   powershell -ExecutionPolicy Bypass -File .\scripts\install-local.ps1
+5. Ask me to reload VS Code:
+   Ctrl+Shift+P -> Developer: Reload Window
+6. Tell me to use:
+   Ctrl+Alt+Shift+M  setup and refresh
+   Ctrl+Alt+Shift+L  list model IDs
+
+Safety:
+Do not write API keys into files.
+Use VS Code SecretStorage prompts only.</code></pre>
+        </div>
+      </section>
+
+      <section id="features" class="section split">
+        <div>
+          <p class="eyebrow">Why</p>
+          <h2>Built for model relays and OpenAI-compatible gateways.</h2>
+          <p>
+            OAI2LMApi is useful, but its output can be verbose. This helper keeps
+            the setup flow short and gives you a compact model list.
+          </p>
+        </div>
+        <ul class="pixel-list">
+          <li>Confirm or replace the endpoint every time you query.</li>
+          <li>Use an existing key or replace it securely.</li>
+          <li>Normalize endpoints to `/v1` automatically.</li>
+          <li>Print only model IDs in a dedicated output channel.</li>
+        </ul>
+      </section>
+
+      <section id="install" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Install</p>
+          <h2>Local install in three commands</h2>
+        </div>
+        <div class="code-grid">
+          <div class="code-card">
+            <h3>PowerShell</h3>
+            <pre><code>code --install-extension oai2lmapi.oai2lmapi
+git clone https://github.com/cppywh/vscode-oai2lmapi-model-discovery.git
+cd vscode-oai2lmapi-model-discovery
+powershell -ExecutionPolicy Bypass -File .\scripts\install-local.ps1</code></pre>
+          </div>
+          <div class="code-card">
+            <h3>Use in VS Code</h3>
+            <pre><code>Ctrl+Shift+P
+Developer: Reload Window
+
+Ctrl+Alt+Shift+M  setup and refresh
+Ctrl+Alt+Shift+L  list model IDs</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <section id="zh" class="section split">
+        <div>
+          <p class="eyebrow">中文</p>
+          <h2>给 OAI2LMApi 的模型查找快捷入口。</h2>
+          <p>
+            适合中转站、模型网关、本地 OpenAI-compatible 服务。按快捷键输入 URL 和 key，
+            然后在独立输出通道里看一行一个模型 ID。
+          </p>
+        </div>
+        <div class="terminal small">
+          <div class="terminal-title">
+            <span></span>
+            <span></span>
+            <span></span>
+            <strong>中文关键词</strong>
+          </div>
+          <pre><code>VS Code 模型查找
+OAI2LMApi 模型查询
+OpenAI 兼容 API 中转站
+模型列表 /v1/models
+中转站可用模型 ID</code></pre>
+        </div>
+      </section>
+
+      <section id="seo" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Discovery</p>
+          <h2>Search engine basics included</h2>
+          <p>
+            The site includes canonical links, meta descriptions, Open Graph
+            tags, JSON-LD structured data, robots.txt, sitemap.xml, and bilingual
+            keyword coverage.
+          </p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Google</h3>
+            <p>
+              Clear titles, helpful page text, crawlable static HTML, and
+              structured data help search systems understand the project.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Baidu</h3>
+            <p>
+              Chinese copy, localized keywords, robots.txt, sitemap.xml, and
+              manual submission through Baidu Search Resource Platform help
+              discovery.
+            </p>
+          </article>
+          <article class="card">
+            <h3>AI Readers</h3>
+            <p>
+              A direct deploy prompt and llms.txt make it easier for AI agents
+              to understand how to install the tool safely.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        MIT ·
+        <a href="https://github.com/cppywh/vscode-oai2lmapi-model-discovery">GitHub repository</a>
+        ·
+        <a href="./llms.txt">llms.txt</a>
+      </p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
