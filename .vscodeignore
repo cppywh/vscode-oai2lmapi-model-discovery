@@ -1,0 +1,9 @@
+.git/**
+.github/**
+.vscode-test/**
+node_modules/**
+*.vsix
+scripts/**
+index.md
+CHANGELOG.md
+SECURITY.md

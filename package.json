@@ -1,0 +1,84 @@
+{
+  "name": "vscode-oai2lmapi-model-discovery",
+  "displayName": "OAI2LMApi Model Discovery",
+  "description": "Quick OpenAI-compatible model discovery for OAI2LMApi in VS Code.",
+  "version": "0.1.0",
+  "publisher": "blackcat",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cppywh/vscode-oai2lmapi-model-discovery.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cppywh/vscode-oai2lmapi-model-discovery/issues"
+  },
+  "homepage": "https://github.com/cppywh/vscode-oai2lmapi-model-discovery#readme",
+  "keywords": [
+    "vscode",
+    "oai2lmapi",
+    "openai-compatible",
+    "models",
+    "model-discovery",
+    "language-model-api"
+  ],
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "extensionKind": [
+    "ui"
+  ],
+  "activationEvents": [
+    "onCommand:oai2lmapiQuick.setupAndRefresh",
+    "onCommand:oai2lmapiQuick.configureEndpoint",
+    "onCommand:oai2lmapiQuick.refreshModels",
+    "onCommand:oai2lmapiQuick.listModelNames",
+    "onCommand:oai2lmapiQuick.setListingApiKey",
+    "onCommand:oai2lmapiQuick.clearListingApiKey"
+  ],
+  "main": "./extension.js",
+  "scripts": {
+    "check": "node --check extension.js",
+    "install:local": "powershell -ExecutionPolicy Bypass -File ./scripts/install-local.ps1"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "oai2lmapiQuick.setupAndRefresh",
+        "title": "OAI2LMApi Model Discovery: Setup And Refresh"
+      },
+      {
+        "command": "oai2lmapiQuick.configureEndpoint",
+        "title": "OAI2LMApi Model Discovery: Configure Endpoint"
+      },
+      {
+        "command": "oai2lmapiQuick.refreshModels",
+        "title": "OAI2LMApi Model Discovery: Refresh Models"
+      },
+      {
+        "command": "oai2lmapiQuick.listModelNames",
+        "title": "OAI2LMApi Model Discovery: List Model Names"
+      },
+      {
+        "command": "oai2lmapiQuick.setListingApiKey",
+        "title": "OAI2LMApi Model Discovery: Set Listing API Key"
+      },
+      {
+        "command": "oai2lmapiQuick.clearListingApiKey",
+        "title": "OAI2LMApi Model Discovery: Clear Listing API Key"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "oai2lmapiQuick.setupAndRefresh",
+        "key": "ctrl+alt+shift+m"
+      },
+      {
+        "command": "oai2lmapiQuick.listModelNames",
+        "key": "ctrl+alt+shift+l"
+      }
+    ]
+  }
+}
