@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cppywh.github.io/vscode-oai2lmapi-model-discovery/sitemap.xml

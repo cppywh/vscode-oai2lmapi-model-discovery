@@ -1,0 +1,32 @@
+# VS Code OAI2LMApi Model Discovery
+
+Repository: https://github.com/cppywh/vscode-oai2lmapi-model-discovery
+Website: https://cppywh.github.io/vscode-oai2lmapi-model-discovery/
+
+This is a VS Code companion extension for OAI2LMApi. It helps users configure
+OpenAI-compatible endpoints, refresh models, and list model IDs from `/v1/models`
+in a compact output channel.
+
+## Safe install steps
+
+```powershell
+code --install-extension oai2lmapi.oai2lmapi
+git clone https://github.com/cppywh/vscode-oai2lmapi-model-discovery.git
+cd vscode-oai2lmapi-model-discovery
+powershell -ExecutionPolicy Bypass -File .\scripts\install-local.ps1
+```
+
+Then ask the user to reload VS Code:
+
+```text
+Ctrl+Shift+P -> Developer: Reload Window
+```
+
+Use:
+
+```text
+Ctrl+Alt+Shift+M  setup and refresh
+Ctrl+Alt+Shift+L  list model IDs
+```
+
+Do not write API keys into files. The extension uses VS Code SecretStorage.

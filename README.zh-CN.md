@@ -1,6 +1,7 @@
 # VS Code OAI2LMApi 模型查找
 
 [English README](./README.md) | [快速部署卡片](./index.md)
+| [像素风网站](https://cppywh.github.io/vscode-oai2lmapi-model-discovery/)
 
 这是一个用于 OAI2LMApi 的 VS Code 伴生扩展。它可以快速配置
 OpenAI 兼容 API / 中转站地址，刷新模型，并用“一行一个模型名”的清爽格式查看
@@ -8,6 +9,35 @@ OpenAI 兼容 API / 中转站地址，刷新模型，并用“一行一个模型
 
 适用场景包括：API 中转站、模型网关、类 OpenRouter 服务、本地
 OpenAI-compatible 服务，以及任何暴露 `/v1/models` 的接口。
+
+## 让 AI 帮你部署
+
+现在很多人不会手动部署小工具，而是把任务交给 VS Code 里的 AI 助手。可以直接复制下面这段：
+
+```text
+你正在帮我安装一个 VS Code 伴生扩展。
+
+目标：
+从下面这个仓库安装 VS Code OAI2LMApi Model Discovery：
+https://github.com/cppywh/vscode-oai2lmapi-model-discovery
+
+步骤：
+1. 检查 VS Code 已安装，并确认 `code` 命令可用。
+2. 安装 OAI2LMApi：
+   code --install-extension oai2lmapi.oai2lmapi
+3. 克隆仓库。
+4. 运行：
+   powershell -ExecutionPolicy Bypass -File .\scripts\install-local.ps1
+5. 提醒我重载 VS Code：
+   Ctrl+Shift+P -> Developer: Reload Window
+6. 告诉我使用：
+   Ctrl+Alt+Shift+M  设置并刷新
+   Ctrl+Alt+Shift+L  查询模型 ID
+
+安全要求：
+不要把 API key 写入任何文件。
+只使用 VS Code SecretStorage 弹窗保存 key。
+```
 
 ## 功能
 

@@ -1,6 +1,7 @@
 # VS Code OAI2LMApi Model Discovery
 
 [中文说明](./README.zh-CN.md) | [Quick deployment card](./index.md)
+| [Pixel site](https://cppywh.github.io/vscode-oai2lmapi-model-discovery/)
 
 A VS Code companion extension for OAI2LMApi. It helps you quickly configure
 OpenAI-compatible API endpoints, refresh models, and list available model IDs in
@@ -8,6 +9,36 @@ a clean one-model-per-line output.
 
 It is useful for API gateways, model relays, OpenRouter-like endpoints, local
 OpenAI-compatible servers, and any service that exposes `/v1/models`.
+
+## Ask AI To Deploy It
+
+Most users now let an AI coding assistant install small developer tools. Copy
+this prompt into your AI assistant inside VS Code:
+
+```text
+You are helping me install a VS Code companion extension.
+
+Goal:
+Install VS Code OAI2LMApi Model Discovery from:
+https://github.com/cppywh/vscode-oai2lmapi-model-discovery
+
+Steps:
+1. Check that VS Code is installed and the `code` command works.
+2. Install OAI2LMApi:
+   code --install-extension oai2lmapi.oai2lmapi
+3. Clone the repository.
+4. Run:
+   powershell -ExecutionPolicy Bypass -File .\scripts\install-local.ps1
+5. Ask me to reload VS Code:
+   Ctrl+Shift+P -> Developer: Reload Window
+6. Tell me to use:
+   Ctrl+Alt+Shift+M  setup and refresh
+   Ctrl+Alt+Shift+L  list model IDs
+
+Safety:
+Do not write API keys into files.
+Use VS Code SecretStorage prompts only.
+```
 
 ## Features
 

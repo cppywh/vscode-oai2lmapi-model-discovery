@@ -2,6 +2,28 @@
 
 This is the short copy-paste guide for installing the extension locally.
 
+Website:
+
+```text
+https://cppywh.github.io/vscode-oai2lmapi-model-discovery/
+```
+
+AI assistant prompt:
+
+```text
+Install VS Code OAI2LMApi Model Discovery from:
+https://github.com/cppywh/vscode-oai2lmapi-model-discovery
+
+Install OAI2LMApi first:
+code --install-extension oai2lmapi.oai2lmapi
+
+Then clone the repository and run:
+powershell -ExecutionPolicy Bypass -File .\scripts\install-local.ps1
+
+Do not write API keys into files.
+Use VS Code SecretStorage prompts only.
+```
+
 ## 1. Install dependency
 
 ```powershell
